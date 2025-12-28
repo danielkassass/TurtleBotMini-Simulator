@@ -1,0 +1,4 @@
+# turtle nominal calibration -- dimensions in mm
+steps_per_wheel_rotation 4096
+wheel_diameter 49.0
+axle_length 80.0

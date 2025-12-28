@@ -1,0 +1,13 @@
+<svg height="297mm" width="210mm"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="-50 -50 310 397 ">
+  
+<rect style="fill:none;stroke:#00008f;stroke-width:1.5"
+  id="A4sheet"
+  width="210" height="297"
+  x="0" y="0"/>
+  
+<!-- example line -->
+<line x1="0.0" y1="0.0" x2="210.0" y2="297.0" style="stroke:grey;stroke-width:0.3"/>
+
+</svg>
